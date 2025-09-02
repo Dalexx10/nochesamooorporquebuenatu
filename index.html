@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>eres la mejor💗💗💗</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-image: url('fondo.jpeg'); /* Reemplaza con tu imagen */
+      background-size: cover;
+      background-position: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .recuadro {
+      background-color: rgba(220, 220, 220, 0.9); /* gris claro con un poco de transparencia */
+      width: 60%;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .recuadro img {
+      max-width: 100%;
+      height: auto;
+      margin: 20px 0;
+      border-radius: 5px;
+    }
+
+    .texto {
+      font-size: 18px;
+      color: #333;
+      white-space: pre-wrap; /* respeta saltos de línea */
+      text-align: justify;
+    }
+
+    /* Cursor parpadeando */
+    .cursor {
+      display: inline-block;
+      width: 2px;
+      height: 20px;
+      background: #333;
+      animation: blink 0.8s infinite;
+      vertical-align: bottom;
+      margin-left: 2px;
+    }
+
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="recuadro">
+    <p class="texto" id="maquina"></p>
+    <span class="cursor"></span>
+    <img src="f1.jpeg" alt="Imagen central">
+    <img src="f2.jpeg" alt="Imagen central">
+    <p class="firma">
+      Te amo con todo mi corazón canelita, eres la mejor. Recuerda que siempre contaras conmigo mi amoor y mi apoyo 💗<br>
+      —Dave. O
+    </p>
+  </div>
+
+  <!-- 🎵 Audio con barra de control -->
+  <div style="text-align: center; margin-top: 20px;">
+    <audio controls autoplay loop>
+      <source src="audio.ogg" type="audio/ogg">
+      Tu navegador no soporta el audio en formato OGG.
+    </audio>
+  </div>
+
+  <script>
+    const texto =`AMOOOR, antes de que cierres tus ojitos tan tan hermosos, quiero decirte que eres la mejor, que me siento muy feliz porque todo va para mejor en tu vida y eso hace que se haga como un cono que, porque ahorita estamos separados pero llegara el momentos donde nos juntemos y ese momento va a llegar en unos años y cuando eso suceda nada ni nadie nos separara. Pero quiero decirte que me siento muy feliz porque eres la mejor mi vida, te estas adaptando muy bien y yo se que lograras adaptarte mi vida, tambien es increible lo del gym mi amooor, recuerda cuidarte y WORK SMART NO HARD, entonces para avanzar abra veces donde tengas que soltar y eso no esta mal, solo el tiempo y tu objetivos tendran la demanda para saber como avanzara todo. Pero por el momento te quiero recordar que eres la mujer más hermosa del mundo, que eres perfecta, eres bonita, eres lindisima, eres guapisima, eres hermosisima, eres THE MOST BEAUTIFUL WOMAN IN THE WORLD, ERES PERFECTA. Tu cuerpo es hermosamente perfecto mi vida hermosa y tu carita es igual de bonita y perfecta, eso debes recordalo siempre, que eres el punto maximo de la perfección, que eres tan hermosa que demuestras que los esteriotipos son una tonteria, porque tu ERES THE MOST BEAUTIFUL WOMAN IN THE WORLD y que el make up tu no lo necesitas para ser hermosa y bonita, porque tu eres hermosa y bonita mi vida, recuerdalo siempre mi amor, eres la mejor, estas buenisima, me encantas, eres the most beautiful woman in the world. ERES PERFECTA AMOOOR MIO 😭😭😭😭😭😭😭💗💗💗💗💗💗💗💗 Amoor tambien recuerda tu brillo y tu valor que es inemenso, porque tu tienes el poder de gacer los momentos felices en momentos aún mas felices y lo momentos no del todo felices hacerlos felices, porque esos ojos, esa risa y tu presencia lo son todo mi amor 😭😭💗💗💗💗💗💗 te amo demasiado amor de mi existencia have a beautiful night, tan hermosa like ur eyes. TE A TE AMO MUCHO AMOR DE MI VIDA 😭😭😭💗💗💗💗💗💗💗💗`;
+
+    let i = 0;
+    const speed = 40; // Velocidad en ms (más bajo = más rápido)
+
+    function typeWriter() {
+      if (i < texto.length) {
+        document.getElementById("maquina").innerHTML += texto.charAt(i);
+        i++;
+        setTimeout(typeWriter, speed);
+      }
+    }
+
+    window.onload = typeWriter;
+  </script>
+
+</body>
+</html>
+G
